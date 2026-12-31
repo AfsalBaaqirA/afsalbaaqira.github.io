@@ -129,7 +129,6 @@ button { color: inherit; }
   grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
   align-items: stretch;
   min-height: calc(100dvh - 134px);
-  padding-bottom: 96px;
   overflow: visible;
 }
 
@@ -314,29 +313,29 @@ h1 em { color: var(--brown); font-weight: 500; }
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  min-height: 90px;
-  padding: 14px clamp(22px, 5vw, 76px);
+  min-height: 64px;
+  padding: 8px clamp(22px, 5vw, 76px);
   border-top: 1px solid var(--line);
   background: rgba(245, 241, 234, .98);
 }
-.footer-copy { color: var(--muted); font-family: var(--mono); font-size: 10px; }
-.footer-links { display: flex; align-items: center; gap: 8px; }
+.footer-copy { color: var(--muted); font-family: var(--mono); font-size: 9px; }
+.footer-links { display: flex; align-items: center; gap: 4px; }
 .footer-links a {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
+  gap: 6px;
+  padding: 6px 9px;
   border: 1px solid transparent;
   border-radius: 10px;
   color: var(--ink-soft);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 600;
   transition: color 150ms ease, background 150ms ease, border-color 150ms ease;
 }
 .footer-links a:hover { color: var(--brown-dark); background: rgba(255,255,255,.5); border-color: var(--line); }
-.footer-icon { width: 18px; height: 18px; flex: 0 0 18px; fill: currentColor; }
-.icon-x { width: 16px; height: 16px; flex-basis: 16px; }
-.footer-arrow { margin-left: 1px; color: var(--muted); font-size: 11px; }
+.footer-icon { width: 16px; height: 16px; flex: 0 0 16px; fill: currentColor; }
+.icon-x { width: 14px; height: 14px; flex-basis: 14px; }
+.footer-arrow { margin-left: 1px; color: var(--muted); font-size: 10px; }
 
 @media (min-width: 1500px) {
   .content-panel { padding-left: 90px; padding-right: 90px; }
@@ -364,10 +363,10 @@ h1 em { color: var(--brown); font-weight: 500; }
   .content-column { overflow: visible; }
   .content-panel { width: 100%; min-height: 0; padding: 28px 22px 45px; }
   .visual-column { display: none; }
-  .site-footer { min-height: 80px; padding: 10px 16px; }
+  .site-footer { min-height: 64px; padding: 8px 16px; }
   .footer-links { gap: 3px; flex-wrap: wrap; }
-  .footer-links a { gap: 5px; padding: 8px 9px; font-size: 9px; }
-  .footer-icon { width: 15px; height: 15px; flex-basis: 15px; }
+  .footer-links a { gap: 5px; padding: 6px 8px; font-size: 9px; }
+  .footer-icon { width: 14px; height: 14px; flex-basis: 14px; }
   .footer-copy { font-size: 8px; }
 }
 
