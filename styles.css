@@ -188,6 +188,10 @@ h1 em { color: var(--brown); font-weight: 500; }
 .experience-list h3 { margin: 0 0 5px; color: var(--ink); font-size: 13px; font-weight: 700; line-height: 1.5; }
 .experience-list h3 span { color: var(--brown); font-weight: 500; }
 .experience-list p { margin: 0; color: #6b6054; font-size: 12px; line-height: 1.7; }
+.experience-list ul { margin: 0; padding-left: 17px; color: #6b6054; font-size: 12px; line-height: 1.7; }
+.experience-list li { margin: 5px 0; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 22px; }
+.link-pending { display: inline-block; margin-top: 10px; color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: .04em; }
 
 .inline-facts {
   display: grid;
@@ -213,7 +217,9 @@ h1 em { color: var(--brown); font-weight: 500; }
 .project-copy h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 7px; font-size: 21px; }
 .project-copy h2 a { color: var(--clay); font-family: var(--sans); font-size: 15px; transition: transform 150ms ease; }
 .project-copy h2 a:hover { transform: translate(2px, -2px); }
-.project-copy p { margin-bottom: 11px; color: #62584c; font-size: 13px; line-height: 1.75; }
+.project-copy p { margin-bottom: 9px; color: #62584c; font-size: 13px; line-height: 1.75; }
+.project-copy ul { margin: 0 0 11px; padding-left: 17px; color: #62584c; font-size: 13px; line-height: 1.7; }
+.project-copy li { margin: 4px 0; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag-list span { padding: 4px 8px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.35); color: var(--brown-dark); font-family: var(--mono); font-size: 9px; line-height: 1.3; }
 .project-demo { display: inline-flex; gap: 5px; margin-top: 12px; color: var(--brown); font-size: 11px; font-weight: 700; }

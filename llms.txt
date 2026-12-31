@@ -1,31 +1,57 @@
 # Afsal Baaqir A
 
-> Software engineer focused on native iOS, full-stack systems, and applied AI. Based in Bengaluru, India.
+> Software Engineer · Bengaluru, India. I build software that works for people across native iOS, full-stack systems, and applied AI. I spent nearly two years at Zoho building the Zoho Desk iOS app and a Swift SDK shared across iOS teams.
 
-## About
+## Focus and background
 
-Afsal builds mobile products, backend and web systems, and AI tools. Technical interests include modular architecture, resilient mobile data workflows, performance engineering, retrieval-augmented generation, hybrid search, and evidence-grounded LLM systems.
+- Focus: iOS, full-stack development, and applied AI
+- Education: B.E. Computer Science and Engineering, Velammal College of Engineering and Technology (Anna University), 2020–2024; CGPA 8.93/10
+- Experience: Member of Technical Staff at Zoho; IT Intern at Garrett — Advancing Motion; Intern at Kaar Technologies
+
+## Experience highlights
+
+- Architected a modular Swift SDK (MVVM) used across multiple iOS teams and apps.
+- Built SQLite offline persistence, caching, and multi-device sync.
+- Migrated ticket history from Objective-C to Swift, removing memory leaks.
+- Fixed memory and latency bottlenecks using Xcode Instruments.
+- Built UIKit and SwiftUI screens with VIPER alongside UX designers.
+- Built an event-driven, multi-account AWS compliance pipeline and a Power BI portal that reduced manual reporting effort by 80%.
+- Built a sales forecasting app with Angular, Flask, MongoDB, and SARIMAX.
 
 ## Selected projects
 
-- [PriorGraph](https://github.com/AfsalBaaqirA/PriorGraph): Prior-art explorer using BM25, dense retrieval, FAISS, reciprocal-rank fusion, cross-encoder reranking, and quote-verified evidence. Python, FastAPI, React.
-- [ExpenseManagement](https://github.com/AfsalBaaqirA/ExpenseManagement): Modular iOS personal finance app using Swift, UIKit, VIPER, Core Data, Core Graphics, and biometric authentication.
-- [FlightTicketBookingApp](https://github.com/AfsalBaaqirA/FlightTicketBookingApp): Angular, Flask, and MongoDB booking system with session authentication, role-based access, flight search, and booking management.
-- [AutonomousTagging](https://github.com/AfsalBaaqirA/AutonomousTagging): Forum tag prediction using text preprocessing, TF-IDF, and multi-label scikit-learn classification.
-- [Freight Rate Prediction](https://github.com/AfsalBaaqirA/Freight_Rate_Prediction_ML): Freight rate modeling with time-aware validation, LightGBM, and CatBoost.
+- PriorGraph: Find prior art from a plain-language description of an invention. Searches patents and arXiv papers on a timeline. Hybrid retrieval with BM25 and embeddings, rank fusion, and cross-encoder reranking. Checks quotes verbatim and downgrades unverified claims. Stores idea text only as a hash; saved runs expire after 30 days. Stack: React, Vite, FastAPI, Supabase, Docker, ONNX. https://github.com/AfsalBaaqirA/PriorGraph
+- RealtimeDBGateway: A streaming Java gateway for friendship and user-update events. About 473K records/sec in a synthetic 1-million-line benchmark. Rejects outdated updates and continues past corrupted records. Stack: Java, Maven, Jackson, JUnit 5. https://github.com/AfsalBaaqirA/RealtimeDBGateway
+- ExpenseManagement: A personal finance tracker for iOS with modular VIPER design, Core Data storage, a custom Core Graphics spending chart, and Face ID, Touch ID, and passcode lock. Stack: Swift, UIKit, Core Data. https://github.com/AfsalBaaqirA/ExpenseManagement
+- Freight Rate Prediction: Predicting truckload rates for 12,000 validation loads. Compared 10 candidates using time-based and cold-start validation, removed a leaky feature and rate outliers, and reached a selection score of 0.648 against 1.000 for the baseline (lower is better). Stack: Python, pandas, scikit-learn, LightGBM, CatBoost. https://github.com/AfsalBaaqirA/Freight_Rate_Prediction_ML
+- Autonomous Forum Tagging: Suggests tags from a post’s title and body using TF-IDF features and a tuned LinearSVC model trained on a Stack Overflow dataset of about 30 GB. Stack: Angular, TypeScript, Flask, scikit-learn, NLTK. https://github.com/AfsalBaaqirA/AutonomousTagging
 
-## Skills
+## Research and publication
 
-Swift, Python, Java, TypeScript, JavaScript, SQL, UIKit, SwiftUI, Core Data, SQLite, Flask, FastAPI, Angular, React, REST APIs, AWS, scikit-learn, NLP, RAG, BM25, FAISS, TensorFlow, Git, Linux.
+- Detecting Fish Species Through Mask R-CNN — IEEE ic-ETITE, 2024, co-author. Applied Mask R-CNN, an instance segmentation model, to detect and classify fish species across varied image types and orientations.
 
-## Education and publication
+## Toolkit
 
-- B.E. Computer Science and Engineering, Velammal College of Engineering and Technology; CGPA 8.93/10.
-- Co-author, “Detecting Fish Species Through Mask R-CNN,” IEEE ic-ETITE 2024.
+- Languages: Swift, Python, Java, TypeScript, JavaScript, SQL, Objective-C
+- iOS: UIKit, SwiftUI, Core Data, MVVM, VIPER, async/await, Xcode
+- Backend and web: FastAPI, Flask, Django, React, Angular, REST APIs
+- Databases: MySQL, MongoDB, SQLite
+- AI: Machine learning, deep learning, NLP, computer vision, LLMs, RAG
+- Cloud and delivery: AWS, Docker, Linux, Git, GitHub, CI/CD
+- Practices: Testing, automation, Agile/Scrum
+- AI coding tools: Cursor, Claude Code, Codex, OpenCode
+
+## Certifications
+
+- AWS Certified Cloud Practitioner
+- Microsoft Certified: Azure AI Fundamentals (Jan 2023)
+- Google Data Analytics Professional Certificate (Oct 2022)
 
 ## Contact
 
-- Email: [afsalbaaqir@gmail.com](mailto:afsalbaaqir@gmail.com)
-- LinkedIn: [linkedin.com/in/afsalbaaqir](https://www.linkedin.com/in/afsalbaaqir/)
-- GitHub: [github.com/AfsalBaaqirA](https://github.com/AfsalBaaqirA)
-- X: [x.com](https://x.com/)
+Have a problem worth exploring?
+
+- Email: afsalbaaqir@gmail.com
+- LinkedIn: https://linkedin.com/in/afsalbaaqir
+- GitHub: https://github.com/AfsalBaaqirA
+- X: https://x.com/afsalbaaqir
