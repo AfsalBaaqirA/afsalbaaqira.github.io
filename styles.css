@@ -126,13 +126,16 @@ button { color: inherit; }
 /* The document owns scrolling; only the right-side artwork sticks to the viewport */
 .workspace {
   display: grid;
+  flex: 1 0 auto;
   grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
   align-items: stretch;
-  min-height: calc(100dvh - 134px);
+  min-height: calc(100dvh - 76px);
   overflow: visible;
 }
 
 .content-column {
+  display: flex;
+  flex-direction: column;
   min-height: 0;
   overflow: visible;
 }
@@ -369,6 +372,7 @@ body.page-leaving .content-panel { opacity: .28; transform: translateY(8px); }
   bottom: 0;
   z-index: 5;
   width: 100%;
+  margin-top: auto;
   padding: 10px 24px 7px;
   border-top: 1px solid var(--line-strong);
   background: rgba(245, 241, 234, .98);
