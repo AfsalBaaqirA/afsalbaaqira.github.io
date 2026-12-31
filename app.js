@@ -56,7 +56,7 @@ function activateSection(name, options = {}) {
   visualLabel.textContent = item.label;
   visualCaption.textContent = item.caption;
 
-  document.querySelector('.content-column').scrollTop = 0;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 
   if (options.updateHash !== false) {
     history.replaceState(null, '', `#${name}`);
