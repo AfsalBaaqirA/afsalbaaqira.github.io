@@ -19,4 +19,4 @@ Then visit `http://localhost:8000`.
 - `app.js` — accessible tab navigation and per-category visual changes
 - `llms.txt` — concise profile and project information for AI agents
 
-The site has About, Projects, Research, and Toolkit tabs. It uses the browser's page-wide scrollbar; the right-side visual stays sticky while the active section's text flows and scrolls naturally. The shared footer appears after the content on every section.
+The site has About, Projects, Research, and Toolkit tabs. On desktop, the layout is split 70/30: the browser's page-wide scrollbar moves the text while the right-side visual stays sticky. The visual is hidden on tablet and mobile widths (900px and below) so the content gets the full width. The shared footer appears after the content on every section.
