@@ -19,7 +19,7 @@ Then visit `http://localhost:8000/about/`.
 - `/research/`
 - `/toolkit/`
 
-The root URL redirects to `/about/`.
+The root URL (`/`) serves the same content as `/about/`.
 
 ## Structure
 
