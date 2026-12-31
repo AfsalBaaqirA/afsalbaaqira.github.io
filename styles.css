@@ -303,15 +303,29 @@ h1 em { color: var(--brown); font-weight: 500; }
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 0 clamp(22px, 5vw, 76px);
+  min-height: 86px;
+  padding: 14px clamp(22px, 5vw, 76px);
   border-top: 1px solid var(--line);
   background: rgba(245, 241, 234, .98);
 }
 .footer-copy { color: var(--muted); font-family: var(--mono); font-size: 9px; }
-.footer-links { display: flex; align-items: center; gap: clamp(12px, 2.6vw, 30px); }
-.footer-links a { color: var(--ink-soft); font-size: 10px; font-weight: 600; transition: color 150ms ease; }
-.footer-links a span { margin-left: 2px; color: var(--muted); }
-.footer-links a:hover { color: var(--clay); }
+.footer-links { display: flex; align-items: center; gap: 8px; }
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 600;
+  transition: color 150ms ease, background 150ms ease, border-color 150ms ease;
+}
+.footer-links a:hover { color: var(--brown-dark); background: rgba(255,255,255,.5); border-color: var(--line); }
+.footer-icon { width: 16px; height: 16px; flex: 0 0 16px; fill: currentColor; }
+.icon-x { width: 14px; height: 14px; flex-basis: 14px; }
+.footer-arrow { margin-left: 1px; color: var(--muted); font-size: 10px; }
 
 @media (min-width: 1500px) {
   .content-panel { padding-left: 90px; padding-right: 90px; }
@@ -339,9 +353,11 @@ h1 em { color: var(--brown); font-weight: 500; }
   .content-column { overflow: visible; }
   .content-panel { width: 100%; min-height: 0; padding: 28px 22px 45px; }
   .visual-column { display: none; }
-  .site-footer { min-height: 52px; padding: 8px 16px; }
-  .footer-links { gap: 10px; }
-  .footer-copy, .footer-links a { font-size: 8px; }
+  .site-footer { min-height: 76px; padding: 10px 16px; }
+  .footer-links { gap: 4px; }
+  .footer-links a { gap: 5px; padding: 8px 9px; font-size: 8px; }
+  .footer-icon { width: 14px; height: 14px; flex-basis: 14px; }
+  .footer-copy { font-size: 8px; }
 }
 
 @media (max-width: 410px) {
