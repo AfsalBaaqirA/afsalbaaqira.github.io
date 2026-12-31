@@ -1,0 +1,31 @@
+# Afsal Baaqir A
+
+> Software engineer focused on native iOS, full-stack systems, and applied AI. Based in Bengaluru, India.
+
+## About
+
+Afsal builds mobile products, backend and web systems, and AI tools. Technical interests include modular architecture, resilient mobile data workflows, performance engineering, retrieval-augmented generation, hybrid search, and evidence-grounded LLM systems.
+
+## Selected projects
+
+- [PriorGraph](https://github.com/AfsalBaaqirA/PriorGraph): Prior-art explorer using BM25, dense retrieval, FAISS, reciprocal-rank fusion, cross-encoder reranking, and quote-verified evidence. Python, FastAPI, React.
+- [ExpenseManagement](https://github.com/AfsalBaaqirA/ExpenseManagement): Modular iOS personal finance app using Swift, UIKit, VIPER, Core Data, Core Graphics, and biometric authentication.
+- [FlightTicketBookingApp](https://github.com/AfsalBaaqirA/FlightTicketBookingApp): Angular, Flask, and MongoDB booking system with session authentication, role-based access, flight search, and booking management.
+- [AutonomousTagging](https://github.com/AfsalBaaqirA/AutonomousTagging): Forum tag prediction using text preprocessing, TF-IDF, and multi-label scikit-learn classification.
+- [Freight Rate Prediction](https://github.com/AfsalBaaqirA/Freight_Rate_Prediction_ML): Freight rate modeling with time-aware validation, LightGBM, and CatBoost.
+
+## Skills
+
+Swift, Python, Java, TypeScript, JavaScript, SQL, UIKit, SwiftUI, Core Data, SQLite, Flask, FastAPI, Angular, React, REST APIs, AWS, scikit-learn, NLP, RAG, BM25, FAISS, TensorFlow, Git, Linux.
+
+## Education and publication
+
+- B.E. Computer Science and Engineering, Velammal College of Engineering and Technology; CGPA 8.93/10.
+- Co-author, “Detecting Fish Species Through Mask R-CNN,” IEEE ic-ETITE 2024.
+
+## Contact
+
+- Email: [afsalbaaqir@gmail.com](mailto:afsalbaaqir@gmail.com)
+- LinkedIn: [linkedin.com/in/afsalbaaqir](https://www.linkedin.com/in/afsalbaaqir/)
+- GitHub: [github.com/AfsalBaaqirA](https://github.com/AfsalBaaqirA)
+- X: [x.com](https://x.com/)
